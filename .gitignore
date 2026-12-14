@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Java / Maven
+target/
+*.class
+*.jar
+!mvnw
+!mvnw.cmd
+
+# Runtime artifacts
+uploads/
+generated/
+*.zip
+*.log
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
